@@ -14,3 +14,8 @@ An interactive CLI game where the program generates a random number between **1 
 A basic cybersecurity utility that evaluates how strong a user-entered password is based on standard complexity criteria.
 * **Features:** Checks password length (8+ and 12+ characters) and character variety (uppercase, lowercase, digits, and special characters), then outputs a breakdown along with a **WEAK**, **MODERATE**, or **STRONG** rating.
 * **Key Concepts:** Character classification (`ctype.h`: `isupper`, `islower`, `isdigit`), string traversal, and scoring logic.
+
+### 4. Capitals of India ('04_india_capitals.c')
+A simple C program using if/else if and strcmp() to display the capital of all 28 Indian states. Accepts uppercase input with underscores for spaces (e.g., UTTAR_PRADESH).
+**Features:** Asks for the state name from user and for two word or spaced state names requires and underscore between the words.
+**Key Concepts:** if-elif-else loop, string read and string compare used.
